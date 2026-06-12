@@ -1,177 +1,138 @@
-# 🛡️ AI-Enhanced Intrusion Detection System (IDS)
+<div align="center">
 
-### Cybersecurity Threat Detection Using Machine Learning
+# 🛡️ AI-Enhanced Intrusion Detection System
 
----
+**Cybersecurity Threat Detection Powered by Machine Learning**
 
-## 📌 Project Description
+[![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
+[![Flask](https://img.shields.io/badge/Flask-2.x-000000?style=for-the-badge&logo=flask&logoColor=white)](https://flask.palletsprojects.com)
+[![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-ML-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)](https://scikit-learn.org)
 
-In today's interconnected digital world, protecting organizational networks and sensitive information from cyber threats is a critical challenge. This project presents an **AI-Enhanced Intrusion Detection System (IDS)** that utilizes **Machine Learning** techniques to identify and classify network intrusions with improved accuracy.
-
-The system is built using a **Random Forest Classifier** trained on a balanced intrusion dataset. Users can enter network traffic parameters through a web interface, and the model predicts whether the traffic is normal or represents a potential cyber attack.
-
-This project demonstrates the practical application of Artificial Intelligence in strengthening cybersecurity defenses against modern threats.
+</div>
 
 ---
 
-## 🎯 Objectives
+## 📌 Overview
 
-- Detect malicious network activities using Machine Learning.
-- Classify network traffic as normal or suspicious.
-- Provide a simple and interactive web interface for predictions.
-- Improve intrusion detection accuracy using balanced datasets.
-- Demonstrate the integration of AI with cybersecurity solutions.
+An AI-powered **Intrusion Detection System (IDS)** that classifies network traffic as **normal or malicious** using a trained Random Forest Classifier. Built with Flask, the system provides an interactive dark-theme web dashboard where users can input network traffic parameters and receive instant threat classification.
+
+> Demonstrates the practical integration of Machine Learning into modern cybersecurity workflows.
 
 ---
 
-## 🛠️ Technologies Used
+## ✨ Features
 
-- **Python 3.10+**
-- **Flask** (Backend Framework)
-- **HTML5**
-- **CSS3**
-- **Pandas**
-- **NumPy**
-- **Scikit-Learn**
-- **Imbalanced-Learn (SMOTE)**
-- **Joblib**
-- **Jupyter Notebook**
+| Feature | Description |
+|---|---|
+| 🤖 **ML-Powered Detection** | Random Forest Classifier trained on a balanced intrusion dataset |
+| ⚡ **Real-Time Prediction** | Instant classification of network traffic parameters |
+| 🎨 **Dark Cybersecurity UI** | Animated, responsive dark-theme dashboard |
+| 📊 **Feature Summary** | Visual breakdown of all input parameters after prediction |
+| 🔔 **Threat Alerting** | Color-coded safe / threat visual indicators |
+| 📱 **Responsive Design** | Works across desktop and mobile devices |
+
+---
+
+## 🗂️ Project Structure
+
+```
+AI_Enhanced_Intrusion_Detection_System/
+│
+├── 📁 templates/
+│   └── index.html                          ← Jinja2 HTML template (no inline CSS/JS)
+│
+├── 📁 static/
+│   ├── css/
+│   │   └── style.css                       ← Dark theme styles
+│   └── js/
+│       └── main.js                         ← Dynamic UI behaviour
+│
+├── 📁 screenshots/
+│   ├── AI12.png
+│   └── AI22.png
+│
+├── 🐍 app.py                               ← Flask application & prediction route
+├── 🤖 random_forest_model_4_features.joblib ← Trained ML model
+├── 📊 web_attacks_balanced.csv             ← Balanced training dataset
+├── 📦 requirements.txt                     ← Python dependencies
+├── 📓 Untitled.ipynb                       ← Model training notebook
+└── 📄 README.md
+```
 
 ---
 
 ## 🧠 Machine Learning Model
 
-The project uses a **Random Forest Classifier** trained on network intrusion data.
+- **Algorithm:** Random Forest Classifier
+- **Library:** Scikit-Learn
+- **Balancing Technique:** SMOTE (Imbalanced-Learn)
+- **Serialization:** Joblib
 
-### Features Used
+### 📥 Input Features
 
-- Flow Duration
-- Total Forward Packets
-- Total Backward Packets
-- Total Length of Forward Packets
-
-### Model File
-
-```bash
-random_forest_model_4_features.joblib
-```
-
-The model is trained on a balanced dataset to improve classification performance and reduce bias toward majority classes.
-
----
-
-## 📂 Dataset
-
-Dataset File:
-
-```bash
-web_attacks_balanced.csv
-```
-
-The dataset contains network traffic records with attack labels and was preprocessed before training.
-
-### Example Features
-
-| Feature                     | Description                    |
-| --------------------------- | ------------------------------ |
-| Flow Duration               | Total duration of network flow |
-| Total Fwd Packets           | Number of forward packets      |
-| Total Backward Packets      | Number of backward packets     |
-| Total Length of Fwd Packets | Total size of forward packets  |
-
----
-
-## 📁 Project Structure
-
-```bash
-AI-ENHANCED-INTRUSION-DETECTION-SYSTEM/
-│
-├── CYBER_PROJECT/
-│   ├── templates/
-│   │   └── index.html
-│   │
-│   ├── app.py
-│   ├── random_forest_model_4_features.joblib
-│   ├── web_attacks_balanced.csv
-│   ├── requirements.txt
-│   ├── Untitled.ipynb
-│   └── README.md
-│
-├── screenshots/
-│   ├── home.png
-│   ├── prediction.png
-│   └── result.png
-│
-├── Documentation/
-│   └── Project_Report.pdf
-│
-└── README.md
-```
+| # | Feature | Description |
+|---|---|---|
+| 1 | **Flow Duration** | Total duration of the network flow (µs) |
+| 2 | **Total Fwd Packets** | Number of packets sent in the forward direction |
+| 3 | **Total Backward Packets** | Number of packets sent in the backward direction |
+| 4 | **Total Length of Fwd Packets** | Total payload size of forward packets (bytes) |
 
 ---
 
 ## 📸 Screenshots
 
-### Prediction 1
+### 🖥️ Home — Input Dashboard
+![Home Dashboard](screenshots/home_page.png)
 
-![Prediction 1](screenshots/AI12.png)
+### 🔍 Prediction Result
+![Prediction Result](screenshots/detection_1.png)
 
-### Prediction 2
-
-![Prediction 2](screenshots/AI22.png)
+![Prediction Result](screenshots/detection_2.png)
 
 ---
 
 ## ⚙️ Installation & Setup
 
-### Clone Repository
+### 1️⃣ Clone the Repository
 
 ```bash
 git clone <repository-url>
-cd CYBER_PROJECT
+cd AI_Enhanced_Intrusion_Detection_System
 ```
 
-### Create Virtual Environment
-
-#### Windows
+### 2️⃣ Create a Virtual Environment
 
 ```bash
+# Windows
 python -m venv venv
 venv\Scripts\activate
-```
 
-#### Linux / macOS
-
-```bash
+# macOS / Linux
 python3 -m venv venv
 source venv/bin/activate
 ```
 
----
-
-### Install Dependencies
+### 3️⃣ Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-If requirements file does not work:
+If the requirements file doesn't work:
 
 ```bash
 pip install flask pandas numpy scikit-learn joblib imbalanced-learn
 ```
 
----
-
-## ▶️ Running the Application
+### 4️⃣ Run the Application
 
 ```bash
 python app.py
 ```
 
-Open browser:
+Open your browser at:
 
-```text
+```
 http://127.0.0.1:5000
 ```
 
@@ -179,52 +140,66 @@ http://127.0.0.1:5000
 
 ## 🔍 System Workflow
 
-1. User enters network traffic values.
-2. Flask receives the input.
-3. Random Forest model processes the features.
-4. Model predicts traffic category.
-5. Prediction is displayed on the web interface.
+```
+User Input  ──►  Flask POST /predict  ──►  Feature Array
+                                               │
+                                               ▼
+                                   Random Forest Model
+                                               │
+                                               ▼
+                              Prediction Result  ──►  UI Display
+```
+
+1. User enters 4 network traffic values in the dashboard
+2. Flask receives the POST request at `/predict`
+3. Values are validated and packaged into a NumPy array
+4. Random Forest model classifies the traffic
+5. Result is rendered back to the UI with a color-coded verdict
 
 ---
 
-## 🚀 Features
+## 🛠️ Tech Stack
 
-- Machine Learning based intrusion detection.
-- Flask-powered web interface.
-- Fast prediction results.
-- Balanced dataset training.
-- User-friendly cybersecurity dashboard.
-- Random Forest classification model.
+| Layer | Technology |
+|---|---|
+| **Backend** | Python 3.10+, Flask |
+| **ML** | Scikit-Learn, NumPy, Pandas, Imbalanced-Learn (SMOTE) |
+| **Frontend** | HTML5, CSS3, Vanilla JavaScript |
+| **Fonts** | Space Grotesk, JetBrains Mono (Google Fonts) |
+| **Model Serialization** | Joblib |
 
 ---
 
 ## ✅ Advantages
 
-- High classification accuracy.
-- Easy to use interface.
-- Fast prediction speed.
-- Demonstrates AI in cybersecurity.
-- Can be extended for real-time monitoring.
+- High classification accuracy via Random Forest ensemble
+- Clean, professional dark-theme interface
+- Fast, real-time predictions
+- Balanced dataset training reduces class bias
+- Easily extendable for additional features or attack types
 
 ---
 
-## ❌ Limitations
+## ⚠️ Limitations
 
-- Uses offline dataset.
-- No live packet sniffing.
-- No automatic threat response.
-- Requires retraining for new attack patterns.
+- Uses a static offline dataset — no live packet capture
+- No automatic threat response or alerting pipeline
+- Model requires retraining for new attack patterns
+- No user authentication or session management
 
 ---
 
-## 📌 Conclusion
+## 🚀 Future Enhancements
 
-The AI-Enhanced Intrusion Detection System demonstrates how Machine Learning can be applied to cybersecurity for identifying suspicious network behavior. By leveraging a Random Forest Classifier and a balanced intrusion dataset, the system provides an effective and scalable approach for intrusion detection. The project serves as a strong foundation for building advanced cybersecurity solutions capable of handling modern threats.
+- [ ] Live PCAP / packet sniffing integration
+- [ ] Multi-class attack type display with confidence scores
+- [ ] REST API endpoint for programmatic access
+- [ ] Real-time traffic monitoring dashboard
+- [ ] User authentication and audit logging
+- [ ] Model retraining pipeline with new data
 
 ---
 
 ## 👨‍💻 Developed By
 
 **Vedant Tone**
-
----
