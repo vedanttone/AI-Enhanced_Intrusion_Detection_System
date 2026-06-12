@@ -81,13 +81,10 @@ AI_Enhanced_Intrusion_Detection_System/
 
 ## 📸 Screenshots
 
-### 🖥️ Home — Input Dashboard
-![Home Dashboard](screenshots/home_page.png)
-
 ### 🔍 Prediction Result
-![Prediction Result](screenshots/detection_1.png)
+![Prediction Result](screenshots/AI12.png)
 
-![Prediction Result](screenshots/detection_2.png)
+![Prediction Result](screenshots/AI22.png)
 
 ---
 
